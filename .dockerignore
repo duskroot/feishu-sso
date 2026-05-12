@@ -1,0 +1,11 @@
+node_modules
+dist
+logs
+.env
+*.log
+*.pid
+demo-service
+public-proxy
+sso-gateway
+.git
+.DS_Store

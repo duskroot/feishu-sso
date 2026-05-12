@@ -1,0 +1,11 @@
+.env
+node_modules/
+dist/
+logs/
+/sso-gateway
+/sso-service
+/demo-service
+/public-proxy
+*.log
+*.pid
+.DS_Store
