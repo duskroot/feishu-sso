@@ -448,12 +448,10 @@ const claims = jwt.verify(req.cookies.sso_token, process.env.SSO_JWT_SECRET!, {
 }) as JwtPayload;
 ```
 
-## 安全说明
+## 安全建议
 
 - 生产环境使用 HTTPS。
 - HTTPS 部署时设置 `COOKIE_SECURE=true`。
-- `JWT_SECRET` 应存放在 Secret Manager 或 Kubernetes Secret。
-- 不要提交 `.env`。
 - 生产环境使用严格的 `SERVER_REDIRECT_URI_WHITELIST`，不要使用 `*`。
 - 多子域共享登录态时设置 `COOKIE_DOMAIN=.example.com`。
 - 使用网关透传用户请求头时，后端服务只接受可信网关流量。
